@@ -6,6 +6,16 @@
 
 **ابدأ من هنا:** [Intro](00-intro/README.md)، وبعدها [Setup Choices](choices/README.md) (Kali، الملاحظات، المنصات، ...).
 
+## عن صاحب المسار
+
+متخصص في الـOffensive Security وخريج علوم حاسب. اشتغل مساعد تدريس في برنامج تدريبي للأمن السيبراني، وبنى تحديات CTF مبنية على ثغرات حقيقية في تطبيقات الـWeb.
+
+من شهاداته: **CPTS** و **CWES** من Hack The Box، و **eWPTX** و **eWPT** و **eJPT** من INE، و **Security+** و **Network+** من CompTIA.
+
+[![X: @Maybespecter](https://img.shields.io/badge/@Maybespecter-000000?style=flat&logo=x&logoColor=white)](https://x.com/Maybespecter)
+
+## الوحدات
+
 | # | الوحدة |
 | --- | --- |
 | 00 | [Intro](00-intro/README.md) |
@@ -23,15 +33,5 @@
 | 11 | [Beyond This Path](11-beyond-this-path/README.md) (قريباً) |
 
 > الأسعار والروابط تتغير. آخر مراجعة: **ديسمبر 2026**. إذا لقيت رابط ما يشتغل، بلّغنا في [القناة](https://t.me/IT_Tech_Pioneers_ENG).
-
----
-
-## عن صاحب المسار
-
-متخصص في الـOffensive Security وخريج علوم حاسب. اشتغل مساعد تدريس في برنامج تدريبي للأمن السيبراني، وبنى تحديات CTF مبنية على ثغرات حقيقية في تطبيقات الـWeb.
-
-من شهاداته: **CPTS** و **CWES** من Hack The Box، و **eWPTX** و **eWPT** و **eJPT** من INE، و **Security+** و **Network+** من CompTIA.
-
-[![X: @Maybespecter](https://img.shields.io/badge/@Maybespecter-000000?style=flat&logo=x&logoColor=white)](https://x.com/Maybespecter)
 
 </div>
