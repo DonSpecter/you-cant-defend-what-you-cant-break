@@ -26,6 +26,12 @@
 
 ---
 
-جمع المسار ورتّبه [![X: @Maybespecter](https://img.shields.io/badge/@Maybespecter-000000?style=flat&logo=x&logoColor=white)](https://x.com/Maybespecter)
+## عن صاحب المسار
+
+متخصص في الـOffensive Security وخريج علوم حاسب. اشتغل مساعد تدريس في برنامج تدريبي للأمن السيبراني، وبنى تحديات CTF مبنية على ثغرات حقيقية في تطبيقات الـWeb.
+
+من شهاداته: **CPTS** و **CWES** من Hack The Box، و **eWPTX** و **eWPT** و **eJPT** من INE، و **Security+** و **Network+** من CompTIA.
+
+[![X: @Maybespecter](https://img.shields.io/badge/@Maybespecter-000000?style=flat&logo=x&logoColor=white)](https://x.com/Maybespecter)
 
 </div>
