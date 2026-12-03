@@ -1,0 +1,34 @@
+<div dir="rtl">
+
+# Linux Command Line
+
+**الهدف:** تتعامل مع الـterminal براحة: الملفات، والصلاحيات (permissions)، والعمليات (processes)، والبحث، والـpipes.
+
+## ‏1) Guided: تعلّم
+
+- ‏[Linux Fundamentals Part 1](https://tryhackme.com/room/linuxfundamentalspart1) (TryHackMe، مجاني): فيها جهاز تطبّق عليه مباشرة.
+- ‏[Linux Journey](https://labex.io/linuxjourney) (مجاني): دروس قصيرة ومرتبة، وتقدر ترجع لها كمرجع.
+- ‏[Part 2](https://tryhackme.com/room/linuxfundamentalspart2) و [Part 3](https://tryhackme.com/room/linuxfundamentalspart3) (TryHackMe، مدفوع). **البديل المجاني:** Linux Journey مع Bandit تحت.
+
+## ‏2) Semi-guided: طبّق
+
+- ‏[OverTheWire: Bandit](https://overthewire.org/wargames/bandit/) (مجاني): لعبة على الـterminal. كل مستوى يعطيك كلمة مرور المستوى اللي بعده. **هدفك توصل Level 20 على الأقل.**
+
+## ‏3) Open: اختبر نفسك
+
+- كمّل Bandit للنهاية، **بدون** ما تشوف حلول.
+- ‏[CMD Challenge](https://cmdchallenge.com/) (مجاني): تحديات تحلها بسطر واحد من الأوامر.
+
+## مراجع
+
+- ‏[explainshell.com](https://explainshell.com/): حط أي أمر، ويشرح لك كل جزء فيه.
+- ‏[The Linux Command Line (كتاب مجاني)](https://linuxcommand.org/tlcl.php): إذا تحب تتعمق.
+- ‏`man` و `--help`: عوّد نفسك تقرأها قبل ما تبحث في Google.
+
+## ركّز على
+
+‏`ls -la`، `cd`، `find`، `grep`، `cat`، `less`، الـpipes (`|`)، الـredirection (`>`، `>>`)، `chmod`، `chown`، `sudo -l`، `ps aux`، `ss -tulpn`، وكيف تقرأ صلاحيات الملفات (`rwx`).
+
+**التالي:** [Networking Basics](../04-networking-basics/README.md)
+
+</div>
