@@ -10,7 +10,7 @@
 |---|---|---|---|---|
 | <img src="https://cdn.simpleicons.org/tryhackme" width="16" height="16" alt=""> **TryHackMe (THM)** | Rooms فيها شرح واسئلة خطوة بخطوة، و AttackBox في المتصفح | مئات الـrooms، و AttackBox ساعة باليوم | Premium تقريباً 10–11$ بالشهر لو سنوي، واكثر لو شهري. وفيه MAX للمسارات المتقدمة | **المبتدئ** |
 | <img src="https://cdn.simpleicons.org/hackthebox" width="16" height="16" alt=""> **Hack The Box Academy** | Modules نصية فيها تفاصيل كثيرة وتمارين | Tier 0 | خطة الطالب تقريباً 10$ بالشهر (تحتاج ايميل جامعي) | اللي حاب يفهم بعمق، والتحضير لـCPTS |
-| <img src="https://cdn.simpleicons.org/hackthebox" width="16" height="16" alt=""> **Hack The Box Labs** | Boxes بدون شرح، و Starting Point للبداية | الـboxes النشطة، وجزء من Starting Point | VIP عشان الـboxes القديمة (retired) | **الدرجة المفتوحة** (Open) من السلّم |
+| <img src="https://cdn.simpleicons.org/hackthebox" width="16" height="16" alt=""> **Hack The Box Labs** | Boxes بدون شرح، و Starting Point للبداية | الـboxes النشطة، وجزء من Starting Point | VIP عشان الـboxes القديمة (retired) | اللي حاب يطبق اللي اتعلمه، لكن ابدا بالـEasy Machines |
 | <img src="https://cdn.simpleicons.org/portswigger" width="16" height="16" alt=""> **PortSwigger Web Security Academy** | شرح + labs للـWeb | **كله مجاني** | — | وحدة Web Attacks |
 | **OverTheWire** | العاب على الـterminal | **كله مجاني** | — | تتعلم Linux |
 
