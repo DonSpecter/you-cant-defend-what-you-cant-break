@@ -63,7 +63,7 @@
 
 ## المجتمع
 
-قناة Telegram للأسئلة ومساعدة بعض: [رابط القناة](https://t.me/IT_Tech_Pioneers_ENG)
+قناة Telegram للأسئلة والمساعدة: [رابط القناة](https://t.me/IT_Tech_Pioneers_ENG)
 
 ---
 
