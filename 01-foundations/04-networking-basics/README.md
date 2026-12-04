@@ -2,6 +2,8 @@
 
 # Networking Basics
 
+<p align="center"><img src="https://cdn.simpleicons.org/wireshark" width="56" height="56" alt="Wireshark"></p>
+
 **الهدف:** تفهم كيف الأجهزة تتواصل مع بعض: IP، و Ports، و TCP و UDP، و DNS، و HTTP. وتقدر تقرأ packet capture بسيط.
 
 ## ‏1) Guided: تعلّم
@@ -13,15 +15,7 @@
 
 الـTCP handshake اللي بتدوّر عليه في Wireshark:
 
-```mermaid
-sequenceDiagram
-    participant C as Client
-    participant S as Server
-    C->>S: SYN
-    S->>C: SYN-ACK
-    C->>S: ACK
-    Note over C,S: الاتصال جاهز
-```
+<p align="center"><img src="../../assets/tcp-handshake.svg" alt="TCP three-way handshake" width="75%"></p>
 
 <!-- TODO screenshot: Wireshark showing the 3-way handshake -->
 

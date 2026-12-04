@@ -2,6 +2,8 @@
 
 # Safe Home Lab
 
+<p align="center"><img src="../../assets/home-lab.svg" alt="Kali on NAT, targets on an isolated network" width="85%"></p>
+
 **الهدف:** يكون عندك Kali شغالة، وجهاز هدف واحد على الأقل، وكلها معزولة بطريقة آمنة.
 
 ## 1) جهّز Kali
@@ -15,9 +17,9 @@
 
 | الهدف | إيش هو | السعر |
 |---|---|---|
-| [OWASP Juice Shop](https://owasp.org/www-project-juice-shop/) | تطبيق Web حديث فيه ثغرات مقصودة. يفيدك في وحدة Web Attacks | مجاني |
-| [DVWA](https://github.com/digininja/DVWA) | تطبيق Web بسيط بمستويات صعوبة | مجاني |
-| [Metasploitable 2](https://docs.rapid7.com/metasploit/metasploitable-2/) | Linux قديم فيه خدمات مصابة **(Classic)** | مجاني |
+| <img src="https://cdn.simpleicons.org/owasp/000000/ffffff" width="16" height="16" alt=""> [OWASP Juice Shop](https://owasp.org/www-project-juice-shop/) | تطبيق Web حديث فيه ثغرات مقصودة. يفيدك في وحدة Web Attacks | مجاني |
+| <img src="https://cdn.simpleicons.org/github/181717/ffffff" width="16" height="16" alt=""> [DVWA](https://github.com/digininja/DVWA) | تطبيق Web بسيط بمستويات صعوبة | مجاني |
+| <img src="https://cdn.simpleicons.org/metasploit" width="16" height="16" alt=""> [Metasploitable 2](https://docs.rapid7.com/metasploit/metasploitable-2/) | Linux قديم فيه خدمات مصابة **(Classic)** | مجاني |
 | [VulnHub](https://www.vulnhub.com/) | مكتبة كبيرة من الأجهزة المصابة الجاهزة | مجاني |
 
 > بديل بدون تثبيت: الـrooms في TryHackMe تشغّل لك الهدف عندهم، وتوصل له من AttackBox أو عن طريق الـVPN.

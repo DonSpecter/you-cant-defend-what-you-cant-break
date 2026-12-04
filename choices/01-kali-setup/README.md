@@ -43,19 +43,7 @@
 
 ## الشبكة والعزل (مهم)
 
-```mermaid
-flowchart LR
-    I(("الإنترنت"))
-    K["Kali VM<br/>(NAT)"]
-    subgraph L["شبكة معزولة: Host-only / Internal"]
-        T1["جهاز هدف"]
-        T2["جهاز هدف"]
-    end
-    K --> I
-    K --- T1
-    K --- T2
-    T1 --x I
-```
+<p align="center"><img src="../../assets/home-lab.svg" alt="Kali on NAT, targets on an isolated network" width="85%"></p>
 
 - خلي **Kali** على **NAT**، لأنها تحتاج إنترنت للتحديثات وللاتصال بـTryHackMe و HTB عن طريق VPN.
 - **الأجهزة الهدف** (الأجهزة المصابة اللي تحمّلها عشان تتدرب) لازم تكون **معزولة**: حطها على **Host-only** أو **Internal Network** بس.

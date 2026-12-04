@@ -24,7 +24,7 @@
 
 الاثنين مع بعض. الفيديو يعطيك الصورة الكاملة، والنص تقدر ترجع له وتنسخ منه. ولما تشاهد فيديو، طبّق معه، لا تتفرج بس.
 
-- ‏**IppSec** على [YouTube](https://www.youtube.com/@ippsec)، وتقدر تبحث في فيديوهاته عن أي تقنية من [ippsec.rocks](https://ippsec.rocks/).
+- ‏<img src="https://cdn.simpleicons.org/youtube" width="16" height="16" alt=""> **IppSec** على [YouTube](https://www.youtube.com/@ippsec)، وتقدر تبحث في فيديوهاته عن أي تقنية من [ippsec.rocks](https://ippsec.rocks/).
 - ‏**0xdf** يكتب writeups مفصّلة لـHTB على [0xdf.gitlab.io](https://0xdf.gitlab.io/).
 
 ## إذا علقت: قاعدة الـ45 دقيقة

@@ -22,10 +22,7 @@
 
 ## الوحدات
 
-```mermaid
-flowchart LR
-    P1["Phase 1<br/>Intro + Setup + Foundations"] --> P2["Phase 2<br/>Recon, AI, Web, Reporting"] --> P3["Phase 3<br/>Shells + PrivEsc"] --> P4["Phase 4<br/>Active Directory"]
-```
+<p align="center"><img src="assets/roadmap.svg" alt="Roadmap: 4 phases" width="100%"></p>
 
 | # | الوحدة |
 | --- | --- |

@@ -2,15 +2,17 @@
 
 # Scripting Basics
 
+<p align="center"><img src="https://cdn.simpleicons.org/gnubash/4EAA25/ffffff" width="56" height="56" alt="Bash">&nbsp;&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/python" width="56" height="56" alt="Python"></p>
+
 **الهدف:** تقدر تقرأ script بسيط وتفهمه، وتكتب script صغير يوفّر عليك شغل يدوي. ما تحتاج تصير مبرمج.
 
 ## ‏1) Guided: تعلّم
 
-**Bash**
+**Bash** <img src="https://cdn.simpleicons.org/gnubash/4EAA25/ffffff" width="16" height="16" alt="">
 - ‏[Linux Journey](https://labex.io/linuxjourney) (مجاني): أجزاء الـText-Fu والـvariables.
 - ‏[The Linux Command Line (كتاب مجاني)](https://linuxcommand.org/tlcl.php): الجزء الرابع (Writing Shell Scripts).
 
-**Python**
+**Python** <img src="https://cdn.simpleicons.org/python" width="16" height="16" alt="">
 - ‏[Automate the Boring Stuff with Python](https://automatetheboringstuff.com/) (مجاني أونلاين): الفصول من 1 إلى 6 تكفيك حالياً.
 
 ‏**PowerShell** (بتحتاجه بعدين في Windows)

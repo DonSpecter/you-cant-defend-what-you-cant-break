@@ -2,6 +2,8 @@
 
 # Foundations Gate
 
+<p align="center"><img src="https://cdn.simpleicons.org/linux/000000/ffffff" width="48" height="48" alt="Linux">&nbsp;&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/wireshark" width="48" height="48" alt="Wireshark">&nbsp;&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/gnubash/4EAA25/ffffff" width="48" height="48" alt="Bash">&nbsp;&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/python" width="48" height="48" alt="Python"></p>
+
 قبل أي هجوم، تحتاج أساس: القانون، والمختبر، و Linux، والشبكات، وشوية Scripting. هذه البوابة تأخذ تقريباً **أسبوعين** إذا كنت تدرس كل يوم.
 
 | # | الدرس | الوقت التقريبي |

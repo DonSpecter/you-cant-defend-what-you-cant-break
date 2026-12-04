@@ -2,6 +2,8 @@
 
 # Linux Command Line
 
+<p align="center"><img src="https://cdn.simpleicons.org/linux/000000/ffffff" width="56" height="56" alt="Linux">&nbsp;&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/gnubash/4EAA25/ffffff" width="56" height="56" alt="Bash"></p>
+
 **الهدف:** تتعامل مع الـterminal براحة: الملفات، والصلاحيات (permissions)، والعمليات (processes)، والبحث، والـpipes.
 
 ## ‏1) Guided: تعلّم

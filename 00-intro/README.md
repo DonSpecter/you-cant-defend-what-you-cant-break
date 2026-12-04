@@ -28,10 +28,7 @@
 
 **كل وحدة فيها ثلاث درجات:**
 
-```mermaid
-flowchart LR
-    G["1. Guided<br/>تعلّم"] --> S["2. Semi-guided<br/>طبّق"] --> O["3. Open<br/>اختبر نفسك"]
-```
+<p align="center"><img src="../assets/ladder.svg" alt="Guided, Semi-guided, Open" width="85%"></p>
 
 | الدرجة | إيش تسوي |
 |---|---|
