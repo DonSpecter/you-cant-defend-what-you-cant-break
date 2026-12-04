@@ -9,7 +9,7 @@
 ## ‏1) Guided: تعلّم
 
 - ‏<img src="https://cdn.simpleicons.org/tryhackme" width="16" height="16" alt=""> [Pre Security](https://tryhackme.com/path/outline/presecurity) (TryHackMe، جزئياً مجاني): ركّز على وحدتين: **Network Fundamentals** و **How The Web Works**.
-- ‏[Professor Messer: Network+](https://www.professormesser.com/) (مجاني): فيديوهات قصيرة. شاهد فيديوهات المواضيع اللي ما فهمتها فقط، ما تحتاج تشاهد الكورس كامل.
+- ‏[Professor Messer: Network+](https://www.professormesser.com/) (مجاني): فيديوهات قصيرة. تابع فيديوهات المواضيع اللي ما فهمتها فقط، ما تحتاج تتابع الكورس كامل.
 
 ## ‏2) Semi-guided: طبّق
 
