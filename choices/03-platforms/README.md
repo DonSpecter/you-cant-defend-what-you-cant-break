@@ -12,7 +12,7 @@
 | <img src="https://cdn.simpleicons.org/hackthebox" width="16" height="16" alt=""> **Hack The Box Academy** | Modules نصية فيها تفاصيل كثيرة وتمارين | Tier 0 | خطة الطالب تقريباً 10$ بالشهر (تحتاج ايميل جامعي) | اللي حاب يفهم بعمق، والتحضير لـCPTS |
 | <img src="https://cdn.simpleicons.org/hackthebox" width="16" height="16" alt=""> **Hack The Box Labs** | Boxes بدون شرح، و Starting Point للبداية | الـboxes النشطة، وجزء من Starting Point | VIP عشان الـboxes القديمة (retired) | اللي حاب يطبق اللي اتعلمه، لكن ابدا بالـEasy Machines |
 | <img src="https://cdn.simpleicons.org/portswigger" width="16" height="16" alt=""> **PortSwigger Web Security Academy** | شرح + labs للـWeb | **كله مجاني** | — | وحدة Web Attacks |
-| **OverTheWire** | العاب على الـterminal | **كله مجاني** | — | تتعلم Linux |
+| **OverTheWire** | العاب على الـterminal | **كله مجاني** | — | وحدة Linux Command Line |
 
 ## الاختيار الافتراضي
 
@@ -24,14 +24,12 @@
 
 ## للـWeb: PortSwigger
 
-موقع [Web Security Academy](https://portswigger.net/web-security) مجاني بالكامل، ومن نفس الشركة اللي تسوي Burp Suite. بتستخدمه في وحدة Web Attacks، فما تحتاج تبدا فيه الحين.
+موقع Web Security Academy مجاني بالكامل، ومن نفس الشركة اللي تسوي Burp Suite. بتستخدمه في وحدة Web Attacks، فما تحتاج تبدا فيه الحين.
 
-## مصادر
+## الاسعار
 
 - <img src="https://cdn.simpleicons.org/tryhackme" width="16" height="16" alt=""> [TryHackMe Pricing](https://tryhackme.com/pricing)
 - <img src="https://cdn.simpleicons.org/hackthebox" width="16" height="16" alt=""> [HTB Academy Subscriptions](https://help.hackthebox.com/en/articles/5720974-academy-subscriptions)
-- <img src="https://cdn.simpleicons.org/metasploit" width="16" height="16" alt=""> [OffSec Labs](https://www.offsec.com/labs/)
-- [OverTheWire](https://overthewire.org/wargames/)
 
 **ارجع الى:** [Setup Choices](../README.md)
 
