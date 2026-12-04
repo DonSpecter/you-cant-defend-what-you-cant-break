@@ -6,11 +6,11 @@
 
 **ابدأ من هنا:** [Intro](00-intro/README.md)، وبعدها [Setup Choices](choices/README.md) (Kali، الملاحظات، المنصات، ...).
 
-## عن صاحب المسار
+## whoami?
 
-متخصص في الـOffensive Security وخريج علوم حاسب. اشتغل مساعد تدريس في برنامج تدريبي للأمن السيبراني، وبنى تحديات CTF مبنية على ثغرات حقيقية في تطبيقات الـWeb.
+خريج Computer Science ومتخصص في الـOffensive Security. خريج الدفعة الأولى من برنامج الأمن السيبراني في أكاديمية كاوست (2024)، وطالب في معسكر الأمن السيبراني بأكاديمية طويق. اشتغلت Teaching Assistant في برنامج كاوست للأمن السيبراني (2025)، وطوّرت تحديات لـCTF Event.
 
-من شهاداته: **CPTS** و **CWES** من Hack The Box، و **eWPTX** و **eWPT** و **eJPT** من INE، و **Security+** و **Network+** من CompTIA.
+الشهادات اللي حصلت عليها: **CPTS** و **CWES** من Hack The Box، و **eWPTX** و **eWPT** و **eJPT** من INE، و **Security+** و **Network+** من CompTIA.
 
 [![X: @Maybespecter](https://img.shields.io/badge/@Maybespecter-000000?style=flat&logo=x&logoColor=white)](https://x.com/Maybespecter)
 
