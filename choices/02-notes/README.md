@@ -2,14 +2,16 @@
 
 # Notes
 
+<p align="center"><img src="https://cdn.simpleicons.org/notion/000000/ffffff" width="56" height="56" alt="Notion">&nbsp;&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/obsidian" width="56" height="56" alt="Obsidian"></p>
+
 بعد شهر بتنسى الأمر اللي ضبط معك، وفي كل box جديد بتحتاج ترجع له بسرعة. فالفكرة إنك تبني **Cheat Sheet خاصة فيك** تكبر معك.
 
 ## الخيارات باختصار
 
 | الخيار | وين تنحفظ الملفات | السعر | الحلو فيه | المشاكل |
 |---|---|---|---|---|
-| **Notion** | على سيرفراتهم (Cloud) |  اغلب الميزات اللي تحتاجها مجانية | سهل، فيه قوالب، وتفتحه من أي جهاز | يحتاج إنترنت، وبياناتك عندهم |
-| **Obsidian** | ملفات Markdown على جهازك | مجاني بالكامل | سريع، يشتغل بدون إنترنت، والملفات عندك | المزامنة بين الأجهزة مدفوعة (تقريباً 4$ بالشهر)، أو تسويها بنفسك عن طريق Git |
+| <img src="https://cdn.simpleicons.org/notion/000000/ffffff" width="16" height="16" alt=""> **Notion** | على سيرفراتهم (Cloud) |  اغلب الميزات اللي تحتاجها مجانية | سهل، فيه قوالب، وتفتحه من أي جهاز | يحتاج إنترنت، وبياناتك عندهم |
+| <img src="https://cdn.simpleicons.org/obsidian" width="16" height="16" alt=""> **Obsidian** | ملفات Markdown على جهازك | مجاني بالكامل | سريع، يشتغل بدون إنترنت، والملفات عندك | المزامنة بين الأجهزة مدفوعة (تقريباً 4$ بالشهر)، أو تسويها بنفسك عن طريق Git |
 | **CherryTree** | ملف واحد على جهازك | مجاني ومفتوح المصدر | مرتب على شكل شجرة | شكله قديم، وأحسن شي على Linux و Windows |
 
 ## الاختيار الافتراضي
@@ -41,8 +43,8 @@ Cheat Sheet/
 
 ## مصادر
 
-- [Notion](https://www.notion.com/)
-- ‏[Obsidian](https://obsidian.md/) و [إعلان إنه صار مجاني للشغل](https://obsidian.md/blog/free-for-work/)
+- <img src="https://cdn.simpleicons.org/notion/000000/ffffff" width="16" height="16" alt=""> [Notion](https://www.notion.com/)
+- ‏<img src="https://cdn.simpleicons.org/obsidian" width="16" height="16" alt=""> [Obsidian](https://obsidian.md/) و [إعلان إنه صار مجاني للشغل](https://obsidian.md/blog/free-for-work/)
 - [CherryTree](https://www.giuspen.net/cherrytree/)
 
 **ارجع إلى:** [Setup Choices](../README.md)

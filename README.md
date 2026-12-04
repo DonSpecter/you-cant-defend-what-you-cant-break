@@ -1,8 +1,14 @@
+<p align="center"><img src="assets/banner.svg" alt="You Can't Defend What You Can't Break" width="100%"></p>
+
 <div dir="rtl">
 
 # You Can't Defend What You Can't Break
 
 مسار تعليمي في الـ**Offensive Security**، مبني من أفضل المصادر الموجودة (وأغلبها مجانية)، ومرتب خطوة بخطوة: إيش تتعلم، ومن وين، وبأي ترتيب. والتطبيق يكون فقط على منصات قانونية وفي بيئتك الخاصة.
+
+<p align="center">
+<img src="https://cdn.simpleicons.org/kalilinux" width="28" height="28" alt="Kali Linux">&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/tryhackme" width="28" height="28" alt="TryHackMe">&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/hackthebox" width="28" height="28" alt="Hack The Box">&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/portswigger" width="28" height="28" alt="PortSwigger">&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/burpsuite" width="28" height="28" alt="Burp Suite">&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/wireshark" width="28" height="28" alt="Wireshark">&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/metasploit" width="28" height="28" alt="Metasploit">&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/python" width="28" height="28" alt="Python">&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/gnubash" width="28" height="28" alt="Bash">&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/notion/000000/ffffff" width="28" height="28" alt="Notion">
+</p>
 
 **ابدأ من هنا:** [Intro](00-intro/README.md)، وبعدها [Setup Choices](choices/README.md) (Kali، الملاحظات، المنصات، ...).
 
@@ -15,6 +21,11 @@
 [![X: @Maybespecter](https://img.shields.io/badge/@Maybespecter-000000?style=flat&logo=x&logoColor=white)](https://x.com/Maybespecter)
 
 ## الوحدات
+
+```mermaid
+flowchart LR
+    P1["Phase 1<br/>Intro + Setup + Foundations"] --> P2["Phase 2<br/>Recon, AI, Web, Reporting"] --> P3["Phase 3<br/>Shells + PrivEsc"] --> P4["Phase 4<br/>Active Directory"]
+```
 
 | # | الوحدة |
 | --- | --- |

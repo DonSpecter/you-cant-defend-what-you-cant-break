@@ -31,7 +31,7 @@
 
 ## مراجع
 
-- ‏[Python Docs](https://docs.python.org/3/) (مجاني)
+- ‏<img src="https://cdn.simpleicons.org/python" width="16" height="16" alt=""> [Python Docs](https://docs.python.org/3/) (مجاني)
 - ‏[ShellCheck](https://www.shellcheck.net/) (مجاني): يراجع الـBash script اللي كتبته ويطلّع أخطاءه.
 
 **التالي:** [Am I Ready?](../06-am-i-ready/README.md)

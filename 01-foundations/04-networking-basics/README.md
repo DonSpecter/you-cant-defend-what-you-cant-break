@@ -6,13 +6,27 @@
 
 ## ‏1) Guided: تعلّم
 
-- ‏[Pre Security](https://tryhackme.com/path/outline/presecurity) (TryHackMe، جزئياً مجاني): ركّز على وحدتين: **Network Fundamentals** و **How The Web Works**.
+- ‏<img src="https://cdn.simpleicons.org/tryhackme" width="16" height="16" alt=""> [Pre Security](https://tryhackme.com/path/outline/presecurity) (TryHackMe، جزئياً مجاني): ركّز على وحدتين: **Network Fundamentals** و **How The Web Works**.
 - ‏[Professor Messer: Network+](https://www.professormesser.com/) (مجاني): فيديوهات قصيرة. شاهد فيديوهات المواضيع اللي ما فهمتها فقط، ما تحتاج تشاهد الكورس كامل.
 
 ## ‏2) Semi-guided: طبّق
 
+الـTCP handshake اللي بتدوّر عليه في Wireshark:
+
+```mermaid
+sequenceDiagram
+    participant C as Client
+    participant S as Server
+    C->>S: SYN
+    S->>C: SYN-ACK
+    C->>S: ACK
+    Note over C,S: الاتصال جاهز
+```
+
+<!-- TODO screenshot: Wireshark showing the 3-way handshake -->
+
 - شغّل **Wireshark** على Kali، وافتح أي موقع عادي، وحاول تلقى: الـDNS request، والـTCP handshake (SYN، SYN-ACK، ACK)، والـHTTP request.
-- ‏[Wireshark Sample Captures](https://wiki.wireshark.org/SampleCaptures) (مجاني): ملفات pcap جاهزة تتدرب عليها.
+- ‏<img src="https://cdn.simpleicons.org/wireshark" width="16" height="16" alt=""> [Wireshark Sample Captures](https://wiki.wireshark.org/SampleCaptures) (مجاني): ملفات pcap جاهزة تتدرب عليها.
 - ‏[Subnetting Practice](https://subnettingpractice.com/) (مجاني): تمارين subnetting، كررها لحد ما تصير سهلة.
 
 ## ‏3) Open: اختبر نفسك
@@ -24,7 +38,7 @@
 
 ## مراجع
 
-- ‏[Wireshark User's Guide](https://www.wireshark.org/docs/wsug_html_chunked/) (مجاني)
+- ‏<img src="https://cdn.simpleicons.org/wireshark" width="16" height="16" alt=""> [Wireshark User's Guide](https://www.wireshark.org/docs/wsug_html_chunked/) (مجاني)
 - الـports المشهورة: 21، 22، 23، 25، 53، 80، 110، 139، 143، 443، 445، 3306، 3389، 5985. احفظها.
 
 **التالي:** [Scripting Basics](../05-scripting-basics/README.md)

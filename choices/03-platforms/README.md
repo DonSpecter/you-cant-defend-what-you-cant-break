@@ -2,14 +2,16 @@
 
 # Platforms
 
+<p align="center"><img src="https://cdn.simpleicons.org/tryhackme" width="56" height="56" alt="TryHackMe">&nbsp;&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/hackthebox" width="56" height="56" alt="Hack The Box">&nbsp;&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/portswigger" width="56" height="56" alt="PortSwigger"></p>
+
 ## الخيارات باختصار
 
 | المنصة | أسلوبها | المجاني | المدفوع (تقريباً) | تناسب مين |
 |---|---|---|---|---|
-| **TryHackMe (THM)** | Rooms فيها شرح وأسئلة خطوة بخطوة، و AttackBox في المتصفح | مئات الـrooms، و AttackBox ساعة باليوم | Premium تقريباً 10–11$ بالشهر لو سنوي، وأكثر لو شهري. وفيه MAX للمسارات المتقدمة | **المبتدئ** |
-| **Hack The Box Academy** | Modules نصية فيها تفاصيل كثيرة وتمارين | Tier 0 | خطة الطالب تقريباً 10$ بالشهر (تحتاج إيميل جامعي) | اللي حاب يفهم بعمق، والتحضير لـCPTS |
-| **Hack The Box Labs** | Boxes بدون شرح، و Starting Point للبداية | الـboxes النشطة، وجزء من Starting Point | VIP عشان الـboxes القديمة (retired) | **الدرجة المفتوحة** (Open) من السلّم |
-| **PortSwigger Web Security Academy** | شرح + labs للـWeb | **كله مجاني** | — | وحدة Web Attacks |
+| <img src="https://cdn.simpleicons.org/tryhackme" width="16" height="16" alt=""> **TryHackMe (THM)** | Rooms فيها شرح وأسئلة خطوة بخطوة، و AttackBox في المتصفح | مئات الـrooms، و AttackBox ساعة باليوم | Premium تقريباً 10–11$ بالشهر لو سنوي، وأكثر لو شهري. وفيه MAX للمسارات المتقدمة | **المبتدئ** |
+| <img src="https://cdn.simpleicons.org/hackthebox" width="16" height="16" alt=""> **Hack The Box Academy** | Modules نصية فيها تفاصيل كثيرة وتمارين | Tier 0 | خطة الطالب تقريباً 10$ بالشهر (تحتاج إيميل جامعي) | اللي حاب يفهم بعمق، والتحضير لـCPTS |
+| <img src="https://cdn.simpleicons.org/hackthebox" width="16" height="16" alt=""> **Hack The Box Labs** | Boxes بدون شرح، و Starting Point للبداية | الـboxes النشطة، وجزء من Starting Point | VIP عشان الـboxes القديمة (retired) | **الدرجة المفتوحة** (Open) من السلّم |
+| <img src="https://cdn.simpleicons.org/portswigger" width="16" height="16" alt=""> **PortSwigger Web Security Academy** | شرح + labs للـWeb | **كله مجاني** | — | وحدة Web Attacks |
 | **OverTheWire** | ألعاب على الـterminal | **كله مجاني** | — | تتعلم Linux |
 
 ## الاختيار الافتراضي
@@ -26,9 +28,9 @@
 
 ## مصادر
 
-- [TryHackMe Pricing](https://tryhackme.com/pricing)
-- [HTB Academy Subscriptions](https://help.hackthebox.com/en/articles/5720974-academy-subscriptions)
-- [OffSec Labs](https://www.offsec.com/labs/)
+- <img src="https://cdn.simpleicons.org/tryhackme" width="16" height="16" alt=""> [TryHackMe Pricing](https://tryhackme.com/pricing)
+- <img src="https://cdn.simpleicons.org/hackthebox" width="16" height="16" alt=""> [HTB Academy Subscriptions](https://help.hackthebox.com/en/articles/5720974-academy-subscriptions)
+- <img src="https://cdn.simpleicons.org/metasploit" width="16" height="16" alt=""> [OffSec Labs](https://www.offsec.com/labs/)
 - [OverTheWire](https://overthewire.org/wargames/)
 
 **ارجع إلى:** [Setup Choices](../README.md)

@@ -6,9 +6,9 @@
 
 ## ‏1) Guided: تعلّم
 
-- ‏[Linux Fundamentals Part 1](https://tryhackme.com/room/linuxfundamentalspart1) (TryHackMe، مجاني): فيها جهاز تطبّق عليه مباشرة.
+- ‏<img src="https://cdn.simpleicons.org/tryhackme" width="16" height="16" alt=""> [Linux Fundamentals Part 1](https://tryhackme.com/room/linuxfundamentalspart1) (TryHackMe، مجاني): فيها جهاز تطبّق عليه مباشرة.
 - ‏[Linux Journey](https://labex.io/linuxjourney) (مجاني): دروس قصيرة ومرتبة، وتقدر ترجع لها كمرجع.
-- ‏[Part 2](https://tryhackme.com/room/linuxfundamentalspart2) و [Part 3](https://tryhackme.com/room/linuxfundamentalspart3) (TryHackMe، مدفوع). **البديل المجاني:** Linux Journey مع Bandit تحت.
+- ‏<img src="https://cdn.simpleicons.org/tryhackme" width="16" height="16" alt=""> [Part 2](https://tryhackme.com/room/linuxfundamentalspart2) و [Part 3](https://tryhackme.com/room/linuxfundamentalspart3) (TryHackMe، مدفوع). **البديل المجاني:** Linux Journey مع Bandit تحت.
 
 ## ‏2) Semi-guided: طبّق
 
