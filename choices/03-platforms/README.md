@@ -6,20 +6,20 @@
 
 ## الخيارات باختصار
 
-| المنصة | أسلوبها | المجاني | المدفوع (تقريباً) | تناسب مين |
+| المنصة | اسلوبها | المجاني | المدفوع (تقريباً) | تناسب مين |
 |---|---|---|---|---|
-| <img src="https://cdn.simpleicons.org/tryhackme" width="16" height="16" alt=""> **TryHackMe (THM)** | Rooms فيها شرح وأسئلة خطوة بخطوة، و AttackBox في المتصفح | مئات الـrooms، و AttackBox ساعة باليوم | Premium تقريباً 10–11$ بالشهر لو سنوي، وأكثر لو شهري. وفيه MAX للمسارات المتقدمة | **المبتدئ** |
-| <img src="https://cdn.simpleicons.org/hackthebox" width="16" height="16" alt=""> **Hack The Box Academy** | Modules نصية فيها تفاصيل كثيرة وتمارين | Tier 0 | خطة الطالب تقريباً 10$ بالشهر (تحتاج إيميل جامعي) | اللي حاب يفهم بعمق، والتحضير لـCPTS |
+| <img src="https://cdn.simpleicons.org/tryhackme" width="16" height="16" alt=""> **TryHackMe (THM)** | Rooms فيها شرح واسئلة خطوة بخطوة، و AttackBox في المتصفح | مئات الـrooms، و AttackBox ساعة باليوم | Premium تقريباً 10–11$ بالشهر لو سنوي، واكثر لو شهري. وفيه MAX للمسارات المتقدمة | **المبتدئ** |
+| <img src="https://cdn.simpleicons.org/hackthebox" width="16" height="16" alt=""> **Hack The Box Academy** | Modules نصية فيها تفاصيل كثيرة وتمارين | Tier 0 | خطة الطالب تقريباً 10$ بالشهر (تحتاج ايميل جامعي) | اللي حاب يفهم بعمق، والتحضير لـCPTS |
 | <img src="https://cdn.simpleicons.org/hackthebox" width="16" height="16" alt=""> **Hack The Box Labs** | Boxes بدون شرح، و Starting Point للبداية | الـboxes النشطة، وجزء من Starting Point | VIP عشان الـboxes القديمة (retired) | **الدرجة المفتوحة** (Open) من السلّم |
 | <img src="https://cdn.simpleicons.org/portswigger" width="16" height="16" alt=""> **PortSwigger Web Security Academy** | شرح + labs للـWeb | **كله مجاني** | — | وحدة Web Attacks |
-| **OverTheWire** | ألعاب على الـterminal | **كله مجاني** | — | تتعلم Linux |
+| **OverTheWire** | العاب على الـterminal | **كله مجاني** | — | تتعلم Linux |
 
 ## الاختيار الافتراضي
 
-1. **ابدأ مجاناً على TryHackMe:** مسار [Pre Security](https://tryhackme.com/path/outline/presecurity)، وبعده الـrooms المجانية في كل وحدة من هذا المسار.
-2. **إذا قررت تدفع، اشترك في منصة وحدة بس كل مرة.** لا تجمع اشتراكات ما تستخدمها:
-   - ‏**THM Premium** إذا لسا تحتاج شرح خطوة بخطوة.
-   - ‏**HTB Academy (Student)** إذا عندك إيميل جامعي وحاب تتعمق أكثر.
+1. **ابدا مجاناً على TryHackMe:** مسار [Pre Security](https://tryhackme.com/path/outline/presecurity)، وبعده الـrooms المجانية في كل وحدة من هذا المسار.
+2. **اذا قررت تدفع، اشترك في منصة وحدة بس كل مرة.** لا تجمع اشتراكات ما تستخدمها:
+   - ‏**THM Premium** اذا لسا تحتاج شرح خطوة بخطوة.
+   - ‏**HTB Academy (Student)** اذا عندك ايميل جامعي وحاب تتعمق اكثر.
 3. **للدرجة المفتوحة** (من الوحدة 07 وفوق): HTB Labs.
 
 ## للـWeb: PortSwigger
@@ -33,6 +33,6 @@
 - <img src="https://cdn.simpleicons.org/metasploit" width="16" height="16" alt=""> [OffSec Labs](https://www.offsec.com/labs/)
 - [OverTheWire](https://overthewire.org/wargames/)
 
-**ارجع إلى:** [Setup Choices](../README.md)
+**ارجع الى:** [Setup Choices](../README.md)
 
 </div>

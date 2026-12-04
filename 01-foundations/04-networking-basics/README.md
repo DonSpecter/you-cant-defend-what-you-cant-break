@@ -4,7 +4,7 @@
 
 <p align="center"><img src="https://cdn.simpleicons.org/wireshark" width="56" height="56" alt="Wireshark"></p>
 
-**الهدف:** تفهم كيف الأجهزة تتواصل مع بعض: IP، و Ports، و TCP و UDP، و DNS، و HTTP. وتقدر تقرأ packet capture بسيط.
+**الهدف:** تفهم كيف الاجهزة تتواصل مع بعض: IP، و Ports، و TCP و UDP، و DNS، و HTTP. وتقدر تقرا packet capture بسيط.
 
 ## ‏1) Guided: تعلّم
 
@@ -19,15 +19,15 @@
 
 <!-- TODO screenshot: Wireshark showing the 3-way handshake -->
 
-- شغّل **Wireshark** على Kali، وافتح أي موقع عادي، وحاول تلقى: الـDNS request، والـTCP handshake (SYN، SYN-ACK، ACK)، والـHTTP request.
+- شغّل **Wireshark** على Kali، وافتح اي موقع عادي، وحاول تلقى: الـDNS request، والـTCP handshake (SYN، SYN-ACK، ACK)، والـHTTP request.
 - ‏<img src="https://cdn.simpleicons.org/wireshark" width="16" height="16" alt=""> [Wireshark Sample Captures](https://wiki.wireshark.org/SampleCaptures) (مجاني): ملفات pcap جاهزة تتدرب عليها.
 - ‏[Subnetting Practice](https://subnettingpractice.com/) (مجاني): تمارين subnetting، كررها لحد ما تصير سهلة.
 
 ## ‏3) Open: اختبر نفسك
 
-افتح أي ملف pcap من Sample Captures وجاوب بدون مساعدة:
-- كم جهاز يتواصل في الملف؟ وإيش الـIPs؟
-- إيش البروتوكولات اللي فيه؟
+افتح اي ملف pcap من Sample Captures وجاوب بدون مساعدة:
+- كم جهاز يتواصل في الملف؟ وايش الـIPs؟
+- ايش البروتوكولات اللي فيه؟
 - فيه بيانات مكشوفة (clear text)؟
 
 ## مراجع

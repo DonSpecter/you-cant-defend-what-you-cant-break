@@ -14,22 +14,22 @@
 
 ## ‏2) Semi-guided: طبّق
 
-- ‏[OverTheWire: Bandit](https://overthewire.org/wargames/bandit/) (مجاني): لعبة على الـterminal. كل مستوى يعطيك كلمة مرور المستوى اللي بعده. **هدفك توصل Level 20 على الأقل.**
+- ‏[OverTheWire: Bandit](https://overthewire.org/wargames/bandit/) (مجاني): لعبة على الـterminal. كل مستوى يعطيك كلمة مرور المستوى اللي بعده. **هدفك توصل Level 20 على الاقل.**
 
 ## ‏3) Open: اختبر نفسك
 
 - كمّل Bandit للنهاية، **بدون** ما تشوف حلول.
-- ‏[CMD Challenge](https://cmdchallenge.com/) (مجاني): تحديات تحلها بسطر واحد من الأوامر.
+- ‏[CMD Challenge](https://cmdchallenge.com/) (مجاني): تحديات تحلها بسطر واحد من الاوامر.
 
 ## مراجع
 
-- ‏[explainshell.com](https://explainshell.com/): حط أي أمر، ويشرح لك كل جزء فيه.
-- ‏[The Linux Command Line (كتاب مجاني)](https://linuxcommand.org/tlcl.php): إذا تحب تتعمق.
-- ‏`man` و `--help`: عوّد نفسك تقرأها قبل ما تبحث في Google.
+- ‏[explainshell.com](https://explainshell.com/): حط اي امر، ويشرح لك كل جزء فيه.
+- ‏[The Linux Command Line (كتاب مجاني)](https://linuxcommand.org/tlcl.php): اذا تحب تتعمق.
+- ‏`man` و `--help`: عوّد نفسك تقراها قبل ما تبحث في Google.
 
 ## ركّز على
 
-‏`ls -la`، `cd`، `find`، `grep`، `cat`، `less`، الـpipes (`|`)، الـredirection (`>`، `>>`)، `chmod`، `chown`، `sudo -l`، `ps aux`، `ss -tulpn`، وكيف تقرأ صلاحيات الملفات (`rwx`).
+‏`ls -la`، `cd`، `find`، `grep`، `cat`، `less`، الـpipes (`|`)، الـredirection (`>`، `>>`)، `chmod`، `chown`، `sudo -l`، `ps aux`، `ss -tulpn`، وكيف تقرا صلاحيات الملفات (`rwx`).
 
 **التالي:** [Networking Basics](../04-networking-basics/README.md)
 

@@ -4,17 +4,17 @@
 
 # You Can't Defend What You Can't Break
 
-مسار تعليمي في الـ**Offensive Security**، مبني من أفضل المصادر الموجودة (وأغلبها مجانية)، ومرتب خطوة بخطوة: إيش تتعلم، ومن وين، وبأي ترتيب. والتطبيق يكون فقط على منصات قانونية وفي بيئتك الخاصة.
+مسار تعليمي في الـ**Offensive Security**، مبني من افضل المصادر الموجودة (واغلبها مجانية)، ومرتب خطوة بخطوة: ايش تتعلم، ومن وين، وباي ترتيب. والتطبيق يكون فقط على منصات قانونية وفي بيئتك الخاصة.
 
 <p align="center">
 <img src="https://cdn.simpleicons.org/kalilinux" width="28" height="28" alt="Kali Linux">&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/tryhackme" width="28" height="28" alt="TryHackMe">&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/hackthebox" width="28" height="28" alt="Hack The Box">&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/portswigger" width="28" height="28" alt="PortSwigger">&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/burpsuite" width="28" height="28" alt="Burp Suite">&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/wireshark" width="28" height="28" alt="Wireshark">&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/metasploit" width="28" height="28" alt="Metasploit">&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/python" width="28" height="28" alt="Python">&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/gnubash" width="28" height="28" alt="Bash">&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/notion/000000/ffffff" width="28" height="28" alt="Notion">
 </p>
 
-**ابدأ من هنا:** [Intro](00-intro/README.md)، وبعدها [Setup Choices](choices/README.md) (Kali، الملاحظات، المنصات، ...).
+**ابدا من هنا:** [Intro](00-intro/README.md)، وبعدها [Setup Choices](choices/README.md) (Kali، الملاحظات، المنصات، ...).
 
 ## whoami?
 
-خريج Computer Science ومتخصص في الـOffensive Security. خريج الدفعة الأولى من برنامج الأمن السيبراني في أكاديمية كاوست (2024)، وطالب في معسكر الأمن السيبراني بأكاديمية طويق. اشتغلت Teaching Assistant في برنامج كاوست للأمن السيبراني (2025)، وطوّرت تحديات لـCTF Event.
+خريج Computer Science ومتخصص في الـOffensive Security. خريج الدفعة الاولى من برنامج الامن السيبراني في اكاديمية كاوست (2024)، وطالب في معسكر الامن السيبراني باكاديمية طويق. اشتغلت Teaching Assistant في برنامج كاوست للامن السيبراني (2025)، وطوّرت تحديات لـCTF Event.
 
 الشهادات اللي حصلت عليها: **CPTS** و **CWES** من Hack The Box، و **eWPTX** و **eWPT** و **eJPT** من INE، و **Security+** و **Network+** من CompTIA.
 
@@ -40,6 +40,6 @@
 | 10 | [Job-Ready SOC](10-job-ready-soc/README.md) (قريباً) |
 | 11 | [Beyond This Path](11-beyond-this-path/README.md) (قريباً) |
 
-> الأسعار والروابط تتغير. آخر مراجعة: **ديسمبر 2026**. إذا لقيت رابط ما يشتغل، بلّغنا في [القناة](https://t.me/IT_Tech_Pioneers_ENG).
+> الاسعار والروابط تتغير. آخر مراجعة: **ديسمبر 2026**. اذا لقيت رابط ما يشتغل، بلّغنا في [القناة](https://t.me/IT_Tech_Pioneers_ENG).
 
 </div>
