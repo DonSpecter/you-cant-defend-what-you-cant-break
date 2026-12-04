@@ -16,7 +16,7 @@
 
 ## الاختيار الافتراضي
 
-1. **ابدا مجاناً على TryHackMe:** مسار [Pre Security](https://tryhackme.com/path/outline/presecurity)، وبعده الـrooms المجانية في كل وحدة من هذا المسار.
+1. **سوي حساب مجاني على TryHackMe.** كل وحدة في المسار تحدد لك الـrooms اللي تحلها، فلا تبدا بمصادر ثانية من برا.
 2. **اذا قررت تدفع، اشترك في منصة وحدة بس كل مرة.** لا تجمع اشتراكات ما تستخدمها:
    - ‏**THM Premium** اذا لسا تحتاج شرح خطوة بخطوة.
    - ‏**HTB Academy (Student)** اذا عندك ايميل جامعي وحاب تتعمق اكثر.
@@ -24,7 +24,7 @@
 
 ## للـWeb: PortSwigger
 
-موقع [Web Security Academy](https://portswigger.net/web-security) مجاني بالكامل، ومن نفس الشركة اللي تسوي Burp Suite.
+موقع [Web Security Academy](https://portswigger.net/web-security) مجاني بالكامل، ومن نفس الشركة اللي تسوي Burp Suite. بتستخدمه في وحدة Web Attacks، فما تحتاج تبدا فيه الحين.
 
 ## مصادر
 
